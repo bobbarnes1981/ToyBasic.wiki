@@ -4,8 +4,6 @@ Welcome to the ToyBasic wiki!
 
 Reconsider Brackets/Not classes - similar to Value class?
 
-THINK ABOUT DESIGN OF PARSER/EXPRESSION-VARIABLE: Does interpreter need to pass into parser or should it be passed into expression.Result(), should we just pass in the IHeap?
-
 Maybe remove variable prefix - is it needed?
 
 Implement logical operators XOR,NAND?
