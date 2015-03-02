@@ -14,6 +14,4 @@ Implement Print operators ',; ?
 
 Implement Help
 
-Gosub/Return - using stack to store return?
-
 Make Extensible? Create Basic.Graphics and move standard commands to Basic.Standard ?
