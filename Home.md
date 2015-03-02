@@ -1,5 +1,13 @@
 Welcome to the ToyBasic wiki!
 
+[[Tutorial]]
+
+[[Program Commands]]
+
+[[System Commands]]
+
+[[Architecture]]
+
 ##Todo:
 
 Reconsider Brackets/Not classes - similar to Value class?
